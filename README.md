@@ -263,6 +263,10 @@ To the maximum extent permitted by applicable law, the software is provided "AS 
 <!-- central-sdk-packages:start -->
 <a name="paquets-et-installation"></a>
 
+## Related keyboard and mouse edition
+
+[Interceptor Keyboard Mouse READ](https://github.com/TitanCSA/Interceptor-Keyboard-Mouse-READ) captures keyboard and mouse input on the Windows class-read path and ships its own driver and C++17 SDK. See the [READ first-run guide](https://titancsa.github.io/projects/interceptor-keyboard-mouse-read/) before switching editions.
+
 ## SDK and packages
 
 Choose a language in the [SDK and package guide](https://github.com/TitanCSA/sdk-packages/tree/main/projects/Interceptor#readme) for exact install commands and examples. If your example requires a driver or app, install it separately.
