@@ -129,11 +129,6 @@ you do not modify. [API reference](docs/API.md).
 
 ## Downloads and source
 
-Demo/evaluation driver source is available; see [driver/README.md](driver/README.md) for
-build instructions and separate evaluation-source terms. Those terms apply to
-Titan-authored driver code. Third-party source licenses and existing application/SDK
-licenses remain applicable. Full/commercial implementation and private signing or
-activation material are excluded.
 
 The [latest release](https://github.com/TitanCSA/Interceptor/releases/latest)
 contains both standalone installers, the standalone viewer, an examples ZIP,
@@ -159,7 +154,7 @@ licenses/          Driver terms and attribution
 
 With Visual Studio 2022 C++ tools, a Windows SDK and CMake available, run
 `powershell -ExecutionPolicy Bypass -File .\Build.ps1` to build the user-mode tools.
-The signed driver and recovery binaries are supplied; **Demo/evaluation driver source is documented in [driver/README.md](driver/README.md)**. User-mode source is [MIT](LICENSE); the driver has
+The signed driver and recovery binaries are supplied. User-mode source is [MIT](LICENSE); the driver has
 [separate terms](licenses/BINARY-LICENSE.txt).
 
 For controller-only capture, use [Interceptor Gamepad & Controller](https://github.com/TitanCSA/Interceptor-Gamepad-Controller).
