@@ -46,6 +46,18 @@ Screenshots illustrate the interface; the controller preview uses simulated inpu
 
 <a id="quick-start"></a>
 
+## Release activation help
+
+The NetworkPilot3 Company package includes an updated activation tool and C++ SDK.
+Use `InterceptorActivation.exe --diagnose-network` for a key-free HTTPS check.
+If your application calls the SDK directly, rebuild it with the matching Release SDK.
+Demo users can skip this step.
+
+Error 12175 indicates a response decoding failure with WinINet or an HTTPS
+validation failure with WinHTTP. For a separate connectivity check,
+[download the standalone Windows x64 diagnostic](https://github.com/TitanCSA/Interceptor-Keyboard-Mouse/releases/download/v1.0.5.4-demo-r5/Release-NetworkCheck-Pilot3.zip).
+Keep your license key private when sharing a report.
+
 ## Install and use
 
 1. Download **InterceptorSetup.exe** from this repository's latest release.
